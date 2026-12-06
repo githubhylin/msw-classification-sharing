@@ -1,0 +1,49 @@
+id,no,row,group,name,name_t2,rhw_pct,food_pct,plastic_pct,note,riber_name,riber_ts_contrib,riber_ts,riber_lhv_wet
+R1,1,1,Food,Animal food waste,Animal-derived food waste,5.3179,10.8920,0.0160,,Animal food,4.233,42.86,9.23
+R2,2,2,Food,Vegetable food waste,,17.7991,78.3151,1.0933,,Veg. food,7.15,23.01,2.47
+R10,10,3,Paper,Newsprints,,0.4925,0.0108,0.0557,,Newsprints,3.247,87.05,14.57
+R11,11,4,Paper,Magazines,,0.2864,0.0063,0.0324,,Magazines,0.96,93.8,10.62
+R12,12,5,Paper,Advertisements,,0.8234,0.0181,0.0931,,Advertisements,3.29,91.25,14.45
+R13,13,6,Paper,Books and phonebooks,Books and phonebooks,0.1254,0.0028,0.0142,,Books and phonebooks,0.141,89.49,13.37
+R14,14,7,Paper,Office paper,,0.6501,0.0143,0.0735,,Office paper,0.744,91.25,11.24
+R15,15,8,Paper,Other clean paper,,0.4264,0.0094,0.0482,,Other clean paper,1.391,92.64,12.01
+R16,16,9,Paper,Paper and carton containers,Paper and board packaging,1.0271,0.4031,0.0556,,Paper and carton containers,1.396,77.74,13.47
+R17,17,10,Paper,Cardboard,,5.3928,0.0615,1.1094,,Cardboard,0.348,83.48,12.22
+R19,19,11,Paper,Milk cartons and alike,Milk carton and alike,2.1069,0.8268,0.1141,,Milk cartons and alike,1.928,83.16,17.35
+R20,20,12,Paper,Juice cartons and other carton with alum-foil,Juice cartons and other carton with alu-foil,0.7727,0.3032,0.0418,,Carton with alu-foil,0.577,83.86,19.56
+R21,21,13,Paper,Kitchen tissue,,6.1601,2.4173,0.3336,,Kitchen tissues,1.845,53.14,7.96
+R22,22,14,Paper,Other dirty paper,,3.2776,1.2862,0.1775,,Dirty paper,1.814,75.53,13.17
+R23,23,15,Paper,Other dirty cardboard,,1.2880,0.5055,0.0698,,Dirty cardboard,1.084,86.9,14.45
+R3,3,16,Plastic,Soft plastic,Soft plastic,6.2197,0.3076,30.2694,,Soft plastic,0.88,85.89,34.09
+R4,4,17,Plastic,Plastic bottles,,4.3502,0.1025,53.7242,,Plastic bottles,0.857,89.54,32.48
+R5,5,18,Plastic,Other hard plastic,,0.2229,0.0079,0.5469,,Hard plastic,0.359,96.75,36.12
+R6,6,19,Plastic,Non-recyclable plastic,,1.5208,0.0537,3.7320,,Non-recyclable plastic,6.332,92.87,29.16
+R7,7,20,Garden,"Yard waste, flowers etc.","Yard waste, flowers etc.",2.5724,2.6549,0.0000,,Yard waste,1.715,51.79,5.88
+R8,8,21,Garden,Animals and excrements,,0.2858,0.8373,0.0000,,Animals etc.,0.303,39.58,4.99
+R33,33,22,Misc_comb,Diapers and tampons,,15.0979,0.5125,1.1054,,Diapers and tampons,3.592,54.48,11.07
+R34,34,23,Misc_comb,Cotton stick etc.,"Cotton stick, etc.",0.9435,0.0320,0.0691,,Cottonstick etc.,0.067,44.56,8.64
+R41b,41b,24,Misc_comb,Other cotton etc.,,0.6283,0.0213,0.0460,"Not listed in Ed Table 2 (Ed SI numbers it 41, clashing with Office articles); present in Riber Table 1. Ed Table 2 R18 Other cardboard exists in neither Table 7 nor Riber: treated as 0.",Other cotton etc.,0.144,52.47,11.03
+R9,9,25,Garden,Wood,,1.2890,0.0438,0.0944,,Wood,0.316,84.14,15.61
+R35,35,26,Misc_comb,Textiles,,3.2539,0.0160,0.0000,,Textiles,1.832,94,18.48
+R36,36,27,Misc_comb,"Shoes, leather","Shoes, leather, etc.",0.7127,0.0035,0.0000,,"Shoes, leather",0.419,93.3,22.94
+R37,37,28,Misc_comb,Rubber etc.,,0.2038,0.0010,0.0000,,Rubber etc.,0.053,92.35,27.21
+R41,41,29,Misc_comb,Office articles,,0.4188,0.0142,0.0307,,Office articles,0.337,93.24,25.57
+R38,38,30,Misc_comb,Cigarette buts,Cigarette butts,0.8349,0.0283,0.0611,,Cigarette buts,0.139,65.91,11.57
+R40,40,31,Misc_comb,Other combustibles,,4.1366,0.1404,0.3029,,Other combustibles,0.808,90.53,21.9
+R39,39,32,Misc_comb,Vacuum cleaner bags,,2.6262,0.0892,0.1923,,Vacuum cleaner bags,0.655,70.82,4.58
+R29,29,33,Glass,Clear glass,,0.0006,0.0000,0.0002,,Clear glass,0.757,88.02,-0.27
+R30,30,34,Glass,Green glass,,0.0001,0.0000,0.0000,,Green glass,0.83,96.57,-0.08
+R31,31,35,Glass,Brown glass,,0.8941,0.0000,0.2766,,Brown glass,0.816,94.97,-0.11
+R32,32,36,Glass,Other glass,,0.1298,0.0000,0.0402,,Other glass,0.3,89.65,-0.23
+R24,24,37,Metal,Aluminum containers,,0.4411,0.0112,0.0864,,Al containers,0.396,91.7,-0.19
+R25,25,38,Metal,"Alum-trays, alum-foil","Aluminum trays and foil, etc.",0.3678,0.0093,0.0721,,Al trays/foil,0.432,81.16,5.06
+R26,26,39,Metal,Metal containers (-Al),Metal containers (-Al),0.2394,0.0000,0.0000,,Metal containers,0.162,86.82,-0.3
+R27,27,40,Metal,Metal foil (-Al),Metal foil (Fe),0.0899,0.0000,0.0000,,Metal like foil,0.84,89.35,-0.24
+R28,28,41,Metal,Other of metal,Other metal,0.1561,0.0000,0.0000,,Other of metal,1.07,91.71,-0.19
+R42,42,42,Inert,Soil,,0.3029,0.0026,0.0100,,Soil,0.196,54.43,4.62
+R43,43,43,Inert,"Rocks, stones and gravel",,0.7070,0.0060,0.0233,,Stones and gravel,0.825,100,0
+R44,44,44,Inert,Ash,,0.0000,0.0000,0.0000,,Ash,0.31,,
+R45,45,45,Inert,Ceramics,,0.7934,0.0068,0.0261,,Ceramics,0.565,97.7,-0.05
+R46,46,46,Inert,cat gravel,Cat gravel,3.0142,0.0257,0.0992,,Cat gravel,1.198,83.94,-0.36
+R47,47,47,Inert,Batteries,,0.4134,0.0000,1.5848,,Batteries,0.155,91.1,0.32
+R48,48,48,Inert,Other non-combustibles,,1.1864,0.0000,4.2789,,Other non-combustibles,0.346,63.38,-0.83

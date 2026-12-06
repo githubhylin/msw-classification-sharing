@@ -1,0 +1,55 @@
+{
+  "p": 1.024885003,
+  "p_interval": [
+    1.024881975,
+    1.02488907
+  ],
+  "anchors": 11,
+  "selected_blocks": 27,
+  "combustible_blocks": 19,
+  "combustible_block_types": {
+    "1:1": 9,
+    "n:1": 6,
+    "1:n": 3,
+    "n:n": 1
+  },
+  "common_units": 41,
+  "common_units_positive": 39,
+  "coverage": {
+    "R": {
+      "total": 100.0,
+      "matched": 95.514,
+      "combustible": 89.9748,
+      "classes_matched": 39,
+      "classes_combustible": 31
+    },
+    "G": {
+      "total": 99.9998,
+      "matched": 93.1946,
+      "combustible": 87.7898,
+      "classes_matched": 43,
+      "classes_combustible": 34
+    }
+  },
+  "combustible_gap_pp": 0.000351,
+  "alt_rejected": [
+    "batteries",
+    "magazines_ads_SI",
+    "yard_SI",
+    "animals_SI",
+    "bottles_SI",
+    "hard_plastic_SI",
+    "other_comb_SI",
+    "metal_containers_SI",
+    "aluminium_SI",
+    "other_metal_SI",
+    "gravel_SI",
+    "other_noncomb_SI"
+  ],
+  "nn_block": {
+    "assignments_tested": 32,
+    "assignments_consistent": 0,
+    "whole_block_consistent": true,
+    "treatment": "kept as one combined unit; no internal split estimated"
+  }
+}

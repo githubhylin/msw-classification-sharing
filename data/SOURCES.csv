@@ -1,0 +1,10 @@
+file,columns,source,content
+riber48.csv,"id, no, group, name_t2","Edjabou et al. (2021), Table 2","category code (R + Table 2 number), Table 2 group and Table 2 name where it differs"
+riber48.csv,"row, name, rhw_pct, food_pct, plastic_pct","Edjabou et al. (2021), Table 7","row order, name and wet-mass composition (%) of residual household waste; food and plastic bin columns"
+riber48.csv,"riber_name, riber_ts_contrib","Riber et al. (2009), Appendix A",Riber fraction name and dry-matter (TS) contribution
+riber48.csv,"riber_ts, riber_lhv_wet","Riber et al. (2009), Appendix B",dry matter (% of wet) and wet-basis LHV (MJ/kg wet) per fraction
+gotze52.csv,"id, no, group, name_t2","Edjabou et al. (2021), Table 2","category code (G + Table 2 number), group and Table 2 name where it differs"
+gotze52.csv,"row, name, rhw_pct, food_pct, plastic_pct","Edjabou et al. (2021), Table 8","row order, name and wet-mass composition (%)"
+gotze52.csv,"gotze_id, gotze_lhv_dry, gotze_lhv_sd, gotze_n","Götze et al. (2016b), supplementary data (mmc2.xlsx), sheets 'all Means', 'all STDEV', 'n_replicates'","fraction ID, dry-basis LHV (MJ/kg TS), standard deviation and number of replicates (residual-waste fractions)"
+mapping.csv,"R, G, role, source","Edjabou et al. (2021), Table 2, Supplementary Table 1 and supplementary text; this study","candidate correspondence blocks; source: T2 = same name in Table 2, SI1 = Supplementary Table 1, SIt = supplementary text, ALT = alternative proposed in this study from category descriptions, SRCH = found by exhaustive ratio search (this study)"
+bali/bali_monthly_reports.csv,all,"Bali Refuse Incineration Plant, New Taipei City, public monthly waste-property reports (URL per row)","physical composition (% wet), moisture, ash, combustible, HHV and LHV (kcal/kg) of three same-day samples per month, 2022-07 to 2026-08"

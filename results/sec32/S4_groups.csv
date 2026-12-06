@@ -1,0 +1,11 @@
+﻿scheme,group,n,members,P,Q,h_bar,dH_g
+PF,Food,2,Animal food waste; Vegetable food waste,0.23251,0.11319,21.08873,0.00955
+PF,Paper,13,Newsprints; Magazines; Advertisements; Books and phonebooks; Office paper; Other clean paper; Paper and carton containers; Cardboard; Milk cartons and alike; Juice cartons and other carton with alum-foil; Kitchen tissue; Other dirty paper; Other dirty cardboard,0.3833,0.30394,16.92692,-0.04648
+PF,Plastic,4,Soft plastic; Plastic bottles; Other hard plastic; Non-recyclable plastic,0.17215,0.19292,33.22812,-0.85621
+PF,Garden,3,"Yard waste, flowers; Animals and excrements; Wood",0.04768,0.04492,14.70574,-0.06063
+PF,Misc_comb,10,"Diapers and tampons; Cotton stick; Other cotton; Textiles; Shoes, leather; Rubber; Office articles; Cigarette buts; Other combustibles; Vacuum cleaner bags",0.16435,0.34504,21.12496,0.00518
+HF5,HF5-1,5,"Magazines; Office paper; Other clean paper; Yard waste, flowers; Vacuum cleaner bags",0.11163,0.07899,12.24636,0.11907
+HF5,HF5-2,13,Vegetable food waste; Newsprints; Advertisements; Books and phonebooks; Paper and carton containers; Cardboard; Kitchen tissue; Other dirty paper; Other dirty cardboard; Animals and excrements; Wood; Textiles; Cigarette buts,0.46787,0.39707,17.85899,0.08432
+HF5,HF5-3,8,"Animal food waste; Milk cartons and alike; Juice cartons and other carton with alum-foil; Diapers and tampons; Cotton stick; Other cotton; Shoes, leather; Other combustibles",0.24038,0.32074,23.37874,0.07079
+HF5,HF5-4,3,Non-recyclable plastic; Rubber; Office articles,0.13731,0.03535,31.37112,0.02645
+HF5,HF5-5,3,Soft plastic; Plastic bottles; Other hard plastic,0.04281,0.16784,38.18876,-0.06479

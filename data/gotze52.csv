@@ -1,0 +1,53 @@
+id,no,row,group,name,name_t2,rhw_pct,food_pct,plastic_pct,note,gotze_id,gotze_lhv_dry,gotze_lhv_sd,gotze_n
+G1,1,1,Food,Animal-derived food waste,,5.1888,10.6894,0.0163,,F1,18.8616,0.2749,3
+G2,2,2,Food,Vegetable food waste,,17.3669,76.8580,1.1121,,F2,17.1080,0.0987,3
+G17,17,3,Garden,Plant material,,1.8047,3.4253,0.0000,,Y1,11.3906,0.7048,3
+G18,18,4,Garden,Woody plant material,,0.2745,0.5210,0.0000,,Y2,17.0160,0.0836,3
+G19,19,5,Garden,Humus,,0.4307,0.8174,0.0000,,Y3,14.1156,0.4819,3
+G20,20,6,Garden,Animal excrements-dog,,0.1859,0.3529,0.0000,,Y4,11.8590,0.2280,3
+G21,21,7,Garden,Animal excrements-cat,,0.0930,0.1764,0.0000,,Y5,10.3309,0.2330,3
+G22,22,8,Garden,Animal bedding,,0.0000,0.0000,0.0000,,Y6,15.3363,0.2484,3
+G23,23,9,Paper,Magazines and advertisement,,1.0828,0.0239,0.1276,,PC1,10.8222,0.0282,12
+G24,24,10,Paper,Newsprint,,0.4806,0.0106,0.0566,,PC2,15.7508,0.0160,9
+G25,25,11,Paper,Office/administrative paper,,0.6343,0.0140,0.0747,,PC3,12.2419,0.0312,12
+G26,26,12,Paper,Books,,0.1224,0.0027,0.0144,,PC4,11.7404,0.0314,6
+G27,27,13,Paper,Tissue paper,,6.0105,2.3724,0.3393,,PC5,23.2726,0.3245,3
+G28,28,14,Paper,Other paper,,0.4161,0.0092,0.0490,,PC6,15.2773,0.0625,9
+G29,29,15,Paper,Cardboard and paperboard,,6.2640,0.4559,1.1850,,PC7,14.2064,0.0534,24
+G30,30,16,Paper,Paper and cardboard composites,,7.2644,2.8673,0.4101,,PC8,19.1810,0.1393,12
+G3,3,17,Plastic,Plastic packaging-PET,,0.8064,0.0191,16.7554,,P1,22.9092,0.1261,3
+G4,4,18,Plastic,Plastic packaging-HDPE,,0.6149,0.0146,20.7258,,P2,40.4040,0.1693,3
+G5,5,19,Plastic,Plastic packaging-PP,,0.9697,0.0230,7.0711,,P3,37.8431,0.3685,3
+G6,6,20,Plastic,Plastic packaging-PS,,0.1539,0.0036,1.1287,,P4,36.0429,0.5905,3
+G7,7,21,Plastic,Plastic packaging-expanded PS,,0.1082,0.0026,0.5907,,P5,35.6012,0.3328,3
+G8,8,22,Plastic,Plastic packaging-no label,,0.9956,0.0236,0.0000,,P6,28.3173,0.1778,3
+G9,9,23,Plastic,Plastic packaging-identification code 7-19,,0.0000,0.0000,8.3755,,P7,38.4626,0.3578,3
+G10,10,24,Plastic,Plastic packaging-foil,,6.0686,0.3019,28.1793,,P8,35.7106,0.9126,3
+G11,11,25,Plastic,Plastic packaging-plastic composite,,0.5958,0.0141,2.6101,,P9,31.1827,0.2186,3
+G12,12,26,Plastic,Non-packaging plastic-identification code 7-19,,0.0000,0.0000,0.0000,Götze 2016b: residual-waste LHV not reported (only source-segregated); Ed RHW share is 0.,P10,,,
+G13,13,27,Plastic,Non-packaging plastic-PP,,0.3212,0.0114,1.7185,,P11,41.7121,0.1938,3
+G14,14,28,Plastic,Non-packaging plastic-PET,,0.0285,0.0010,0.0000,,P12,35.1826,0.6521,3
+G15,15,29,Plastic,Non-packaging plastic-no label,,1.3516,0.0480,2.3948,,P13,33.3113,1.2957,3
+G16,16,30,Plastic,Non-packaging plastic-LDPE,,0.0000,0.0000,0.2391,,P14,41.2414,0.1410,3
+G41,41,31,Misc_comb,Sanitary products,,16.2649,0.5554,1.2414,,C1,22.8596,0.3260,3
+G42,42,32,Misc_comb,"Textiles, leather, rubber",,4.0691,0.0201,0.0000,,C2,20.6412,0.1664,3
+G43,43,33,Misc_comb,Vacuum cleaner bags,,2.5624,0.0875,0.1956,,C4,7.6365,0.4971,3
+G44,44,34,Misc_comb,Other combustibles,,5.2594,0.1796,0.4014,,C5,14.8561,0.4954,3
+G31,31,35,Metal,Metal packaging-non-ferrous,,0.2846,0.0000,0.0000,,M1,4.0688,0.2758,
+G32,32,36,Metal,Metal packaging-ferrous,,0.3443,0.0000,0.0000,,M2,1.1949,0.9896,
+G33,33,37,Metal,Metal packaging-aluminum foil,,0.0000,0.0000,0.0000,,M3,4.7040,0.1301,
+G34,34,38,Metal,Non-packaging metal-ferrous,,0.1292,0.0000,0.0000,,M4,8.7990,0.6948,
+G35,35,39,Metal,Non-packaging metal-non-ferrous,,0.1890,0.0000,0.0000,,M5,22.2883,2.7510,
+G36,36,40,Glass,Glass packaging-clear,,0.0006,0.0000,0.0002,,G1,0.5712,0.0912,3
+G37,37,41,Glass,Glass packaging-green,,0.0001,0.0000,0.0000,,G2,0.1749,0.0000,3
+G38,38,42,Glass,Glass packaging-brown,,0.8724,0.0000,0.2813,,G3,0.4529,0.0966,3
+G39,39,43,Glass,Kitchen and table ware glass,,0.0806,0.0000,0.0260,,G4,0.1747,0.0001,3
+G40,40,44,Glass,Other/special glass,,0.0461,0.0000,0.0149,,G5,0.7095,0.4214,3
+G45,45,45,Inert,Ceramics/porcelain,,0.7741,0.0066,0.0265,,i1,0.1483,0.0020,3
+G46,46,46,Inert,Ashes,,0.0000,0.0000,0.0000,,i2,0.1411,0.0014,3
+G47,47,47,Inert,Cat litter,,2.9411,0.0252,0.1009,,i3,-0.0300,0.0280,3
+G48,48,48,Inert,"Gravel, sand, stones",,0.6898,0.0059,0.0237,,i4,0.1154,0.0273,3
+G49,49,49,Inert,Other non-combustibles,,4.0084,0.0343,0.1375,,i5,0.5349,0.1236,3
+G52,52,50,Inert,Residual,,0.6921,0.0059,0.0237,,,,,
+G50,50,51,Inert,WEEE and other hazardous waste,,1.1576,0.0000,4.3524,,,,,
+G51,51,52,Inert,Batteries,,0.0000,0.0201,0.0000,,,,,

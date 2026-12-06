@@ -1,0 +1,11 @@
+scheme,group,replicates,NE,SS
+HF,HF1,1000,0.0,1.0
+HF,HF2,1000,0.0,0.059
+HF,HF3,1000,1.0,1.0
+HF,HF4,1000,0.954,0.956
+HF,HF5,1000,1.0,1.0
+PF,Food,1000,1.0,1.0
+PF,Garden,1000,1.0,1.0
+PF,Misc_comb,1000,0.0,1.0
+PF,Paper,1000,0.0,0.997
+PF,Plastic,1000,1.0,1.0

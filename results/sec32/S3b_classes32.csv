@@ -1,0 +1,33 @@
+﻿id,name,riber_name,group,rhw_pct,riber_ts_contrib,riber_ts,riber_lhv_wet,dm,h,p,q,hf_sameK
+R1,Animal food waste,Animal food,Food,5.3179,4.233,42.86,9.23,0.4286,24.78818,0.08647,0.04047,HF5-3
+R2,Vegetable food waste,Veg. food,Food,17.7991,7.15,23.01,2.47,0.2301,18.89855,0.14605,0.07272,HF5-2
+R10,Newsprints,Newsprints,Paper,0.4925,3.247,87.05,14.57,0.8705,17.10049,0.06632,0.00761,HF5-2
+R11,Magazines,Magazines,Paper,0.2864,0.96,93.8,10.62,0.938,11.48324,0.01961,0.00477,HF5-1
+R12,Advertisements,Advertisements,Paper,0.8234,3.29,91.25,14.45,0.9125,16.06959,0.0672,0.01334,HF5-2
+R13,Books and phonebooks,Books and phonebooks,Paper,0.1254,0.141,89.49,13.37,0.8949,15.22678,0.00288,0.00199,HF5-2
+R14,Office paper,Office paper,Paper,0.6501,0.744,91.25,11.24,0.9125,12.55178,0.0152,0.01053,HF5-1
+R15,Other clean paper,Other clean paper,Paper,0.4264,1.391,92.64,12.01,0.9264,13.15801,0.02841,0.00701,HF5-1
+R16,Paper and carton containers,Paper and carton containers,Paper,1.0271,1.396,77.74,13.47,0.7774,18.02565,0.02852,0.01418,HF5-2
+R17,Cardboard,Cardboard,Paper,5.3928,0.348,83.48,12.22,0.8348,15.12109,0.00711,0.07993,HF5-2
+R19,Milk cartons and alike,Milk cartons and alike,Paper,2.1069,1.928,83.16,17.35,0.8316,21.3575,0.03938,0.03111,HF5-3
+R20,Juice cartons and other carton with alum-foil,Carton with alu-foil,Paper,0.7727,0.577,83.86,19.56,0.8386,23.7942,0.01179,0.01151,HF5-3
+R21,Kitchen tissue,Kitchen tissues,Paper,6.1601,1.845,53.14,7.96,0.5314,17.13094,0.03769,0.05812,HF5-2
+R22,Other dirty paper,Dirty paper,Paper,3.2776,1.814,75.53,13.17,0.7553,18.22728,0.03705,0.04395,HF5-2
+R23,Other dirty cardboard,Dirty cardboard,Paper,1.288,1.084,86.9,14.45,0.869,16.99613,0.02214,0.01987,HF5-2
+R3,Soft plastic,Soft plastic,Plastic,6.2197,0.88,85.89,34.09,0.8589,40.09114,0.01798,0.09485,HF5-5
+R4,Plastic bottles,Plastic bottles,Plastic,4.3502,0.857,89.54,32.48,0.8954,36.55933,0.01751,0.06916,HF5-5
+R5,Other hard plastic,Hard plastic,Plastic,0.2229,0.359,96.75,36.12,0.9675,37.4153,0.00733,0.00383,HF5-5
+R6,Non-recyclable plastic,Non-recyclable plastic,Plastic,1.5208,6.332,92.87,29.16,0.9287,31.58606,0.12934,0.02508,HF5-4
+R7,"Yard waste, flowers etc.",Yard waste,Garden,2.5724,1.715,51.79,5.88,0.5179,13.62488,0.03503,0.02365,HF5-1
+R8,Animals and excrements,Animals etc.,Garden,0.2858,0.303,39.58,4.99,0.3958,16.33211,0.00619,0.00201,HF5-2
+R33,Diapers and tampons,Diapers and tampons,Misc_comb,15.0979,3.592,54.48,11.07,0.5448,22.35809,0.07337,0.14604,HF5-3
+R34,Cotton stick etc.,Cottonstick etc.,Misc_comb,0.9435,0.067,44.56,8.64,0.4456,22.42535,0.00137,0.00746,HF5-3
+R41b,Other cotton etc.,Other cotton etc.,Misc_comb,0.6283,0.144,52.47,11.03,0.5247,23.23181,0.00294,0.00585,HF5-3
+R9,Wood,Wood,Garden,1.289,0.316,84.14,15.61,0.8414,19.01234,0.00645,0.01926,HF5-2
+R35,Textiles,Textiles,Misc_comb,3.2539,1.832,94.0,18.48,0.94,19.81532,0.03742,0.05431,HF5-2
+R36,"Shoes, leather","Shoes, leather",Misc_comb,0.7127,0.419,93.3,22.94,0.933,24.76257,0.00856,0.01181,HF5-3
+R37,Rubber etc.,Rubber etc.,Misc_comb,0.2038,0.053,92.35,27.21,0.9235,29.66612,0.00108,0.00334,HF5-4
+R41,Office articles,Office articles,Misc_comb,0.4188,0.337,93.24,25.57,0.9324,27.60076,0.00688,0.00693,HF5-4
+R38,Cigarette buts,Cigarette buts,Misc_comb,0.8349,0.139,65.91,11.57,0.6591,18.81626,0.00284,0.00977,HF5-2
+R40,Other combustibles,Other combustibles,Misc_comb,4.1366,0.808,90.53,21.9,0.9053,24.44612,0.0165,0.06649,HF5-3
+R39,Vacuum cleaner bags,Vacuum cleaner bags,Misc_comb,2.6262,0.655,70.82,4.58,0.7082,7.47245,0.01338,0.03302,HF5-1

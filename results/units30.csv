@@ -1,0 +1,31 @@
+unit,members,name,PF,HF,cell,type,block,G,p,h,q,h_star,h_star_basis
+R1,R1,Animal food waste,Food,HF3,Food|HF3,1:1,food_animal,G1,0.08702713815789473,24.788184787680823,0.04126373663893814,18.8616,1:1: Gotze class LHV
+R2,R2,Vegetable food waste,Food,HF2,Food|HF2,1:1,food_vegetable,G2,0.1469983552631579,18.898548457192526,0.07414653859801454,17.108,1:1: Gotze class LHV
+R13,R13,Books and phonebooks,Paper,HF2,Paper|HF2,1:1,books,G26,0.0028988486842105262,15.226778410995644,0.002031647061772597,11.7404,1:1: Gotze class LHV
+R14,R14,Office paper,Paper,HF1,Paper|HF1,1:1,office_paper,G25,0.015296052631578946,12.55178082191781,0.010739628507210348,12.2419,1:1: Gotze class LHV
+R15,R15,Other clean paper,Paper,HF1,Paper|HF1,1:1,other_paper,G28,0.028597861842105263,13.158013816925735,0.007151414689748586,15.2773,1:1: Gotze class LHV
+R21,R21,Kitchen tissue,Paper,HF2,Paper|HF2,1:1,tissue,G27,0.03793174342105263,17.130944674444862,0.0592632592422163,23.2726,1:1: Gotze class LHV
+R3,R3,Soft plastic,Plastic,HF5,Plastic|HF5,1:1,soft_plastic,G10,0.018092105263157895,40.09114448713471,0.09671375824995657,35.7106,1:1: Gotze class LHV
+R39,R39,Vacuum cleaner bags,Misc_comb,HF1,Misc_comb|HF1,1:1,vacuum_bags,G43,0.013466282894736843,7.472454109008757,0.033671304269745274,7.6365,1:1: Gotze class LHV
+R10,R10,Newsprints,Paper,HF2,Paper|HF2,1:1,newsprint,G24,0.06675575657894736,17.100493968983344,0.007761599514758494,15.7508,1:1: Gotze class LHV
+R11,R11,Magazines,Paper,HF1,Paper|HF1,n:1,magazines_ads,G23,0.019736842105263157,11.483240938166311,0.004863535294234118,10.8222,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R12,R12,Advertisements,Paper,HF2,Paper|HF2,n:1,magazines_ads,G23,0.06763980263157894,16.069589041095888,0.013602538244634671,10.8222,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R16,R16,Paper and carton containers,Paper,HF2,Paper|HF2,n:1,cardboard,G29,0.02870065789473684,18.025654746591204,0.014455512226217871,14.2064,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R17,R17,Cardboard,Paper,HF2,Paper|HF2,n:1,cardboard,G29,0.007154605263157894,15.121092477240058,0.08150288357526177,14.2064,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R19,R19,Milk cartons and alike,Paper,HF3,Paper|HF3,n:1,composites,G30,0.03963815789473684,21.3574987974988,0.0317201055396095,19.181,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R20,R20,Juice cartons and other carton with alum-foil,Paper,HF3,Paper|HF3,n:1,composites,G30,0.01186266447368421,23.794199856904363,0.011731187877256357,19.181,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R22,R22,Other dirty paper,Paper,HF2,Paper|HF2,n:1,composites,G30,0.03729440789473684,18.22728452270621,0.04481791571002853,19.181,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R23,R23,Other dirty cardboard,Paper,HF2,Paper|HF2,n:1,composites,G30,0.022286184210526316,16.996133486766396,0.020263378622083165,19.181,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R7,R7,"Yard waste, flowers etc.",Garden,HF1,Garden|HF1,1:n,yard_humus,G17;G18;G19,0.03525904605263158,13.624877389457424,0.02411907409925439,12.473443858321048,1:n: Gotze classes weighted by Ed wet x Riber-parent dm
+R8,R8,Animals and excrements,Garden,HF2,Garden|HF2,1:n,animals,G20;G21,0.006229440789473684,16.332107124810513,0.0020479258794231813,11.34945069917533,1:n: Gotze classes weighted by Ed wet x Riber-parent dm
+R4,R4,Plastic bottles,Plastic,HF5,Plastic|HF5,1:n,bottles_composite,G3;G4;G5;G6;G7;G8;G11,0.01761924342105263,36.55932990842081,0.07051841363410444,32.08511279067027,1:n: Gotze classes weighted by Ed wet x Riber-parent dm
+R5+R6,R5;R6,Other hard plastic + Non-recyclable plastic,Plastic,HF4,Plastic|HF4,n:n,nonpack_plastic,G13;G14;G15,0.13756167763157895,31.898820878065333,0.02947383708167442,34.92869200023512,n:n combined unit: Gotze classes weighted by Ed wet x common combination dm
+R33,R33,Diapers and tampons,Misc_comb,HF3,Misc_comb|HF3,n:1,sanitary,G41,0.07384868421052632,22.358091042584437,0.14891205715927916,22.8596,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R34,R34,Cotton stick etc.,Misc_comb,HF3,Misc_comb|HF3,n:1,sanitary,G41,0.001377467105263158,22.42535008976661,0.007611378278433877,22.8596,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R41b,R41b,Other cotton etc.,Misc_comb,HF3,Misc_comb|HF3,n:1,sanitary,G41,0.0029605263157894733,23.231812464265293,0.00596835082946533,22.8596,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R35,R35,Textiles,Misc_comb,HF2,Misc_comb|HF2,n:1,textiles,G42,0.037664473684210525,19.815319148936172,0.05537430332974702,20.6412,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R36,R36,"Shoes, leather",Misc_comb,HF3,Misc_comb|HF3,n:1,textiles,G42,0.008614309210526316,24.762572347266882,0.01203828504395128,20.6412,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R37,R37,Rubber etc.,Misc_comb,HF4,Misc_comb|HF4,n:1,textiles,G42,0.0010896381578947368,29.666118029236603,0.003407354339335958,20.6412,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R38,R38,Cigarette buts,Misc_comb,HF2,Misc_comb|HF2,n:1,other_comb,G44,0.002857730263157895,18.816258534365044,0.009962354521787871,14.8561,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R40,R40,Other combustibles,Misc_comb,HF3,Misc_comb|HF3,n:1,other_comb,G44,0.016611842105263157,24.44611509996686,0.06779727958435595,14.8561,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)
+R41,R41,Office articles,Misc_comb,HF3,Misc_comb|HF3,n:1,other_comb,G44,0.006928453947368422,27.600755040755047,0.007069442357500291,14.8561,n:1: one Gotze class mean assigned to each Riber member (property-assignment assumption)

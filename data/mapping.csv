@@ -1,0 +1,43 @@
+key,R,G,role,source,note
+food_animal,R1,G1,anchor,T2,
+food_vegetable,R2,G2,anchor,T2,
+books,R13,G26,anchor,T2,
+office_paper,R14,G25,anchor,T2,
+other_paper,R15,G28,anchor,T2,
+tissue,R21,G27,anchor,T2,
+soft_plastic,R3,G10,anchor,T2,
+vacuum_bags,R39,G43,anchor,T2,
+glass_brown,R31,G38,anchor,T2,
+ceramics,R45,G45,anchor,T2,
+cat_litter,R46,G47,anchor,T2,
+newsprint,R10,G24,selected,T2,SI Table 1 puts R10 under G23; SI prose lists Newsprint as unchanged
+glass_clear,R29,G36,selected,T2,near-zero values; weak test
+glass_green,R30,G37,selected,T2,near-zero values; weak test
+ash,R44,G46,selected,T2,zero on both sides; no numerical test
+batteries,R47,G51,alt,T2,R=0.4134 but G=0
+magazines_ads,R11;R12,G23,selected,ALT,replaces SI Table 1 (R10;R11)
+magazines_ads_SI,R10;R11,G23,alt,SI1,
+cardboard,R16;R17,G29,selected,SI1,
+composites,R19;R20;R22;R23,G30,selected,SI1,
+yard_SI,R7,G17;G18,alt,SIt,Humus left with animals as in SI Table 1
+yard_humus,R7,G17;G18;G19,selected,ALT,Humus moved from animals to yard
+animals_SI,R8,G19;G20;G21;G22,alt,SI1,
+animals,R8,G20;G21;G22,selected,ALT,without Humus
+bottles_SI,R4,G3;G4;G5;G6;G7;G8;G9,alt,SI1,
+bottles_composite,R4,G3;G4;G5;G6;G7;G8;G9;G11,selected,ALT,adds G11 plastic composite
+hard_plastic_SI,R5,G12;G13;G14;G15;G16,alt,SI1,
+nonpack_plastic,R5;R6,G12;G13;G14;G15;G16,selected,ALT,adds R6 non-recyclable; n:n internal split not unique
+sanitary,R33;R34;R41b,G41,selected,SI1,
+textiles,R35;R36;R37,G42,selected,SI1,
+other_comb,R38;R40;R41,G44,selected,SIt,SI prose adds R40 omitted from SI Table 1
+other_comb_SI,R38;R41,G44,alt,SI1,
+other_glass,R32,G39;G40,selected,SI1,
+metal_containers_SI,R26,G31;G32,alt,SI1,
+aluminium_SI,R24;R25,G33,alt,SI1,
+other_metal_SI,R28,G34;G35,alt,SI1,
+gravel_SI,R42;R43,G48,alt,SI1,
+gravel,R43,G48,selected,ALT,soil R42 left unmatched
+other_noncomb_SI,R48,G49;G50;G52,alt,SI1,
+weee,R48,G50,alt,SRCH,found by exhaustive search; also matches in plastic-stream column
+metal_ferrous,R26;R27;R28,G32;G34,alt,SRCH,numeric twin R26;R27;R28 <-> G31;G35 also matches; ferrous reading preferred by material
+plastic_pack,R3;R4,G3;G4;G5;G6;G7;G8;G9;G10;G11,alt,SRCH,combined packaging block; G11 sits with R4 in RHW but with R3 in the plastic-stream column

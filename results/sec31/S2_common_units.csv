@@ -1,0 +1,42 @@
+﻿unit_id,block,type,R,G,unit,rhw_pct_Rbasis,separable
+U01,food_animal,1:1,R1,G1,Animal food waste,5.3179,True
+U02,food_vegetable,1:1,R2,G2,Vegetable food waste,17.7991,True
+U03,books,1:1,R13,G26,Books and phonebooks,0.1254,True
+U04,office_paper,1:1,R14,G25,Office paper,0.6501,True
+U05,other_paper,1:1,R15,G28,Other clean paper,0.4264,True
+U06,tissue,1:1,R21,G27,Kitchen tissue,6.1601,True
+U07,soft_plastic,1:1,R3,G10,Soft plastic,6.2197,True
+U08,vacuum_bags,1:1,R39,G43,Vacuum cleaner bags,2.6262,True
+U09,newsprint,1:1,R10,G24,Newsprints,0.4925,True
+U10,magazines_ads,n:1,R11,G23,Magazines,0.2864,True
+U11,magazines_ads,n:1,R12,G23,Advertisements,0.8234,True
+U12,cardboard,n:1,R16,G29,Paper and carton containers,1.0271,True
+U13,cardboard,n:1,R17,G29,Cardboard,5.3928,True
+U14,composites,n:1,R19,G30,Milk cartons and alike,2.1069,True
+U15,composites,n:1,R20,G30,Juice cartons and other carton with alum-foil,0.7727,True
+U16,composites,n:1,R22,G30,Other dirty paper,3.2776,True
+U17,composites,n:1,R23,G30,Other dirty cardboard,1.288,True
+U18,yard_humus,1:n,R7,G17,Plant material,1.849609964709388,True
+U19,yard_humus,1:n,R7,G18,Woody plant material,0.28133093329236275,True
+U20,yard_humus,1:n,R7,G19,Humus,0.44141797074324457,True
+U21,animals,1:n,R8,G20,Animal excrements-dog,0.19052612203661287,True
+U22,animals,1:n,R8,G21,Animal excrements-cat,0.09531430526845075,True
+U23,animals,1:n,R8,G22,Animal bedding,0.0,True
+U24,bottles_composite,1:n,R4,G3,Plastic packaging-PET,0.8264672663277278,True
+U25,bottles_composite,1:n,R4,G4,Plastic packaging-HDPE,0.6302017882749502,True
+U26,bottles_composite,1:n,R4,G5,Plastic packaging-PP,0.9938309872991042,True
+U27,bottles_composite,1:n,R4,G6,Plastic packaging-PS,0.15772980194424271,True
+U28,bottles_composite,1:n,R4,G7,Plastic packaging-expanded PS,0.11089255731232658,True
+U29,bottles_composite,1:n,R4,G8,Plastic packaging-no label,1.0203755088738664,True
+U30,bottles_composite,1:n,R4,G9,Plastic packaging-identification code 7-19,0.0,True
+U31,bottles_composite,1:n,R4,G11,Plastic packaging-plastic composite,0.6106264847198167,True
+U32,nonpack_plastic,n:n,R5;R6,G12;G13;G14;G15;G16,combined: Other hard plastic + Non-recyclable plastic,1.7437,False
+U33,sanitary,n:1,R33,G41,Diapers and tampons,15.0979,True
+U34,sanitary,n:1,R34,G41,Cotton stick etc.,0.9435,True
+U35,sanitary,n:1,R41b,G41,Other cotton etc.,0.6283,True
+U36,textiles,n:1,R35,G42,Textiles,3.2539,True
+U37,textiles,n:1,R36,G42,"Shoes, leather",0.7127,True
+U38,textiles,n:1,R37,G42,Rubber etc.,0.2038,True
+U39,other_comb,n:1,R38,G44,Cigarette buts,0.8349,True
+U40,other_comb,n:1,R40,G44,Other combustibles,4.1366,True
+U41,other_comb,n:1,R41,G44,Office articles,0.4188,True
