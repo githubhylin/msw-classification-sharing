@@ -6,6 +6,8 @@ correspondence. All tables, figures and the Supplementary Data workbook are prod
 
 [Open in Colab](https://colab.research.google.com/github/githubhylin/msw-classification-sharing/blob/main/RCR_reproduce.ipynb) · GitHub: https://github.com/githubhylin/msw-classification-sharing · Zenodo DOI: 〔to be added〕
 
+The notebook `RCR_reproduce.ipynb` is saved with its outputs (main tables and Figs. 3, 4 and S1–S4), so the results can be viewed on GitHub without running any code; its sections follow Sections 3.1–3.3 of the paper and Sections S1–S4 of the Supplementary Material.
+
 ## Quick start
 
 ```bash
