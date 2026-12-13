@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software (below) and the associated manuscript listed under preferred-citation."
+title: "Data and code for linking detailed municipal solid waste surveys and routine operational sampling"
+abstract: >-
+  Data tables and Python code reproducing the analysis of fine-category
+  correspondence between Riber and Götze classifications, information retention
+  of physical-feature (PF) and LHV-based (HF) operational groupings, and shared
+  diagnosis of routine PF and HF records under repeated monitoring (Monte Carlo
+  simulation, linear-programming bounds and truth-based evaluation), including
+  all tables, figures and the Supplementary Data workbook.
+type: software
+authors:
+  - family-names: Lin
+    given-names: Hung-Yueh
+    orcid: "https://orcid.org/0009-0009-9150-1137"
+    affiliation: "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung, Taiwan"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/githubhylin/msw-classification-sharing"
+keywords:
+  - municipal solid waste
+  - waste composition
+  - lower heating value
+  - classification aggregation
+  - data sharing
+  - linear programming
+preferred-citation:
+  type: article
+  title: "Linking detailed municipal solid waste surveys and routine operational sampling: Information retention and feedback through complementary classifications"
+  authors:
+    - family-names: Lin
+      given-names: Hung-Yueh
+      orcid: "https://orcid.org/0009-0009-9150-1137"
+      affiliation: "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung, Taiwan"
+  year: 2026
+  journal: "Resources, Conservation and Recycling"

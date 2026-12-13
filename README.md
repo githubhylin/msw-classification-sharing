@@ -1,10 +1,10 @@
-# Sharing operational MSW records across physical and LHV groupings – data and code
+# Linking detailed municipal solid waste surveys and routine operational sampling – data and code
 
 Data and code for the paper on physical (PF) versus LHV-based (HF) grouping of municipal solid waste, information
 retention of group LHV coefficients, and shared diagnosis of operational records through a common fine-category
 correspondence. All tables, figures and the Supplementary Data workbook are produced from the scripts in `src/`.
 
-[Open in Colab](https://colab.research.google.com/github/OWNER/REPO/blob/main/RCR_reproduce.ipynb) · GitHub: 〔to be added〕 · Zenodo DOI: 〔to be added〕
+[Open in Colab](https://colab.research.google.com/github/githubhylin/msw-classification-sharing/blob/main/RCR_reproduce.ipynb) · GitHub: https://github.com/githubhylin/msw-classification-sharing · Zenodo DOI: 〔to be added〕
 
 ## Quick start
 
