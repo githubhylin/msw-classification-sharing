@@ -9,6 +9,7 @@ SRC = Path(__file__).resolve().parent / "src"
 quick, tables = "--quick" in sys.argv, "--tables" in sys.argv
 rep = ["--n_rep", "100"] if quick else []
 steps = [
+    ["fig1.py"],                              # Fig. 1 (conceptual framework)
     ["a1_correspondence.py"],                 # 3.1: correspondence, common factor -> Table 1, S1-S3, Fig. S1
     ["a2_retention.py"], ["fig3.py"],         # 3.2: information retention and bias -> Tables S4, S6, S7, Fig. 3
     ["fig2.py"],                              # Fig. 2 (data alignment schematic)
@@ -23,7 +24,7 @@ steps = [
     ["fig4.py", "60"], ["figS2.py"], ["figS3.py"], ["figS4.py"],
 ]
 if tables:
-    steps = [s for s in steps if s[0] in ("s7_workbook.py", "fig4.py", "figS2.py", "figS3.py", "figS4.py", "fig3.py", "fig2.py")]
+    steps = [s for s in steps if s[0] in ("fig1.py", "s7_workbook.py", "fig4.py", "figS2.py", "figS3.py", "figS4.py", "fig3.py", "fig2.py")]
 for s in steps:
     t = time.time(); print(">>", " ".join(s), flush=True)
     subprocess.run([sys.executable, *s], cwd=SRC, check=True)

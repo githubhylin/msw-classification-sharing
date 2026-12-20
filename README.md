@@ -27,6 +27,7 @@ and matplotlib 3.11 were used; the minimum versions in `requirements.txt` also r
 |---|---|---|---|
 | `a1_correspondence.py` | 2.2, 3.1 | `sec31/` correspondence audit, common units, conversion factor | Table 1, Tables S1–S3, Fig. S1 |
 | `a2_retention.py`, `fig3.py` | 2.3, 3.2 | `sec32/` information retention, prediction bias, group members | Tables S4, S6, S7, Fig. 3 |
+| `fig1.py` | 1, 2.1 | `figs/` conceptual framework | Fig. 1 |
 | `fig2.py` | 2.1 | `figs/` data-alignment schematic | Fig. 2 |
 | `s0_alpha0.py` | 2.4, Text S2.1 | `calibration/` α₀ calibration, rare-category comparison | Table S5 |
 | `s1_units.py` | 2.4 | `units30.csv`, `units30_gotze_weights.csv` (30 computing units, 13 PF×HF cells) | Table S9 (inputs) |
@@ -36,6 +37,8 @@ and matplotlib 3.11 were used; the minimum versions in `requirements.txt` also r
 | `s5_alpha.py` | Text S4.5 | `truth_eval/T8_alpha_sensitivity.csv` | Table S14 |
 | `s7_workbook.py` | – | `RCR_S_Supplementary_Data.xlsx` (sheet-to-table map in its README sheet) | Supplementary Data |
 | `fig4.py`, `figS2.py`, `figS3.py`, `figS4.py` | 3.3, S4 | `fig4/`, `figs/` | Fig. 4, Figs. S2–S4 |
+
+Earlier versions of the figure scripts are kept in `src/legacy/previous_versions/` and the corresponding images in `results/legacy_figures/`; they are not used by `run_all.py`.
 
 `core.py` holds the shared settings and routines (sampling, confidence intervals, the four linear programmes, cell
 scores). `src/legacy/rcr33.py` provides the unit construction used by `s1_units.py`.

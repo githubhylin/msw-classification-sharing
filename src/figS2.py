@@ -1,4 +1,4 @@
-"""Fig. S2: median traced mass M and coverage B of the shared tracing scopes as records accumulate (main case).
+"""Fig. S2: median traced mass M and coverage B of the shared tracing scopes as records accumulate (main scenario).
 Input: Supplementary Data sheet T2 (s7_workbook.py). Output: results/figS2_MB_trajectory.png"""
 import sys, pandas as pd, numpy as np, openpyxl, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
@@ -13,8 +13,8 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9})
 fig, ax = plt.subplots(figsize=(5.2, 4.4))
 for E in (1, 1.5, 2, 2.5):
     m = np.linspace(0, 1, 50); b = E * m; k = b <= 1.0
-    ax.plot(m[k], b[k], color="0.85", lw=.8, zorder=0); xm = min(1 / E, 1) * 0.97
-    ax.text(xm, E * xm, f"E = {E:g}", fontsize=7, color="0.5", ha="right", va="bottom")
+    ax.plot(m[k], b[k], color="0.85", lw=.8, zorder=0); xm = {1: .97, 1.5: .97, 2: .97, 2.5: .89}[E] / E
+    ax.text(xm, E * xm, f"B/M = {E:g}", fontsize=7, color="0.5", ha="right", va="bottom")
 for th in (4, 3, 2):
     t = T[T.threshold == th].sort_values("n")
     g = t.groupby(["M_median", "B_median"], sort=False).n.agg(["min", "max"]).reset_index()   # distinct medians in order of n

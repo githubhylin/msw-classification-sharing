@@ -1,5 +1,5 @@
 """Fig. S4: sensitivity of the score >= 4 tracing scope to alpha0. (a) mean coverage B; (b) share of replicates whose
-score >= 4 set equals the high-n reference set. Input: results/truth_eval/T8_alpha_sensitivity.csv (s5_alpha.py)."""
+score >= 4 set equals the reference set. Input: results/truth_eval/T8_alpha_sensitivity.csv (s5_alpha.py)."""
 from pathlib import Path
 import pandas as pd, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
@@ -13,9 +13,9 @@ for a, x in T.groupby("alpha0"):
     lab = f"α₀ = {a}" + (" (main)" if a == 100 else "")
     ax[0].plot(x.n, x.B_mean, marker="o", ms=3, label=lab, **STY[a])
     ax[1].plot(x.n, x.same_as_ref, marker="o", ms=3, label=lab, **STY[a])
-for k, (a_, yl, top) in enumerate(((ax[0], "Mean coverage B, score ≥ 4", .7), (ax[1], "Score ≥ 4 set = high-n reference set", 1.03))):
+for k, (a_, yl, top) in enumerate(((ax[0], "Mean coverage B, score ≥4", .7), (ax[1], "Score ≥4 set = reference set", 1.03))):
     a_.set_xscale("log"); a_.set_xticks([12, 36, 60, 120, 240]); a_.set_xticklabels(["12", "36", "60", "120", "240"])
-    a_.minorticks_off(); a_.set_ylim(0, top); a_.set_ylabel(yl); a_.set_xlabel("Records per grouping, n (log scale)")
+    a_.minorticks_off(); a_.set_ylim(0, top); a_.set_ylabel(yl); a_.set_xlabel("Records per classification, n (log scale)")
     for s in ("top", "right"): a_.spines[s].set_visible(False)
     a_.text(-.22, 1.02, "(" + "ab"[k] + ")", transform=a_.transAxes, fontweight="bold")
 ax[1].legend(fontsize=7, frameon=False, loc="lower right")

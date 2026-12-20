@@ -1,5 +1,6 @@
-"""Fig. 4 (main text): shared PF and HF observations under repeated monitoring.
-(a) feasible cell-share bounds, (b) group checks and cell LHV, both at n records per grouping (default 60);
+"""Fig. 4 (main text): shared PF and HF observations under repeated operational sampling.
+(a) feasible cell-share bounds, (b) group checks and cell LHV, both at n composition records per classification (default 60);
+simulated ground truth and derived changes are drawn in green (GROUND_TRUTH_COLOR);
 (c) median M and B at equal total composition records (24 and 120) from the T5 table.
 Inputs: results/units30.csv, results/mc/cell_bounds_a100.csv.gz, results/mc/groups_a100.csv.gz,
         results/truth_eval/cell_scores_a100.csv.gz, results/truth_eval/T5_equal_records_a100.csv
@@ -17,6 +18,9 @@ TRI_A, TRI_B = "#333333", "#7b241c"
 PAL = ["#ffffff", "#fdebd6", "#fbc99a", "#f39a6b", "#de6b4f"]
 LO, HI = 7, 41
 BLU, ORA, BLK = "#1f77b4", "#ff7f0e", "#222222"
+GROUND_TRUTH_COLOR = "#237A3B"          # simulated ground truth and derived changes
+GROUND_TRUTH_LIGHT = "#9CC8A6"          # projection line of the true-share marker
+HIST_COLOR = "#333333"                  # historical markers
 
 
 def tables(n, tag="a100"):
@@ -87,16 +91,16 @@ def panel_a(ax, u, c):
         for (n, lab, col), yy in zip(SEG, (.54, .44, .34)):
             ax.plot([X(r[f"{n}_lo"]), X(r[f"{n}_hi"])], [y0 + yy] * 2, color=col, lw=2.0, solid_capstyle="butt")
             ax.text(x0 + .03, y0 + yy, lab, fontsize=5, va="center", color=col)
-        for v, mk in ((p0, "^"), (p1, "v")):
-            ax.plot([X(v)] * 2, [y0 + .30, y0 + .62], color="#888", lw=.4, ls=":")
-            ax.plot(X(v), y0 + .69, marker=mk, ms=4.6, mfc="none", mec=TRI_A, mew=1)
+        for v, mk, mc, lc in ((p0, "^", HIST_COLOR, "#888"), (p1, "v", GROUND_TRUTH_COLOR, GROUND_TRUTH_LIGHT)):
+            ax.plot([X(v)] * 2, [y0 + .30, y0 + .62], color=lc, lw=.4, ls=":")
+            ax.plot(X(v), y0 + .69, marker=mk, ms=4.6, mfc="none", mec=mc, mew=1)
         ys = y0 + .22
         ax.plot([X(lo), X(hi)], [ys] * 2, color="#888", lw=.5)
         for v, ha in ((lo, "center"), (hi, "center")):
             ax.plot([X(v)] * 2, [ys - .03, ys + .03], color="#888", lw=.5)
             ax.text(X(v), ys - .05, f"{v:.3f}", fontsize=4.8, ha=ha, va="top", color="#666")
         dp = r.share_change
-        ax.text(x0 + .96, y0 + .86, f"Δp {dp:+.3f}", ha="right", va="center", fontsize=6.4,
+        ax.text(x0 + .96, y0 + .86, f"Δp {dp:+.3f}", ha="right", va="center", fontsize=6.4, color=GROUND_TRUTH_COLOR,
                 fontweight="bold" if abs(dp) >= .03 else "normal")
 
     frame(ax, rows, cols, c.index, draw, None)
@@ -109,12 +113,16 @@ def panel_a(ax, u, c):
           Line2D([], [], color=ORA, lw=2, label="HF alone"),
           Line2D([], [], color=BLK, lw=2, label="PF × HF (shared)"),
           Line2D([], [], color="#888", lw=.6, label="local scale (min–max)"),
-          Line2D([], [], marker="^", mfc="none", mec=TRI_A, ls="", ms=6, label="historical share"),
-          Line2D([], [], marker="v", mfc="none", mec=TRI_A, ls="", ms=6, label="true share"),
+          Line2D([], [], marker="^", mfc="none", mec=HIST_COLOR, ls="", ms=6, label="historical share"),
+          Line2D([], [], marker="v", mfc="none", mec=GROUND_TRUTH_COLOR, ls="", ms=6, label="true share"),
           Line2D([], [], color=STC, marker="$★$", ls="", ms=8, label="strong share signal ≥ 50 %"),
-          Line2D([], [], ls="", label="Δp  true share change (bold: |Δp| ≥ 0.03)")]
-    ax.legend(handles=hd, fontsize=5.9, frameon=False, loc="upper left", bbox_to_anchor=(3.04 / 5, 1.0),
+          Line2D([], [], ls="", label="Δp  true share change (bold: |Δp| ≥ 0.03)"),
+          Line2D([], [], ls="", label="Green: simulated ground truth\nand derived changes")]
+    leg = ax.legend(handles=hd, fontsize=5.9, frameon=False, loc="upper left", bbox_to_anchor=(3.04 / 5, 1.0),
               handlelength=1.5, labelspacing=.25, borderaxespad=.2)
+    for t in leg.get_texts():
+        if t.get_text().startswith(("true share", "Δp", "Green")):
+            t.set_color(GROUND_TRUTH_COLOR)
 
 
 def panel_b(ax, u, c, g):
@@ -142,18 +150,21 @@ def panel_b(ax, u, c, g):
             ax.plot([X(v)] * 2, [ya - .025, ya + .025], color="#999", lw=.5)
             if i == bottom[k.split("|")[1]]:
                 ax.text(X(v), ya - .045, str(v), fontsize=5, ha="center", va="top", color="#777")
-        ax.plot([max(X(r.h_min), X(LO)), X(r.h_max)], [ya, ya], color="#888", lw=4, solid_capstyle="butt", alpha=.85)
-        ax.plot(X(r.hist_lhv), ya + .09, marker="^", ms=4.6, mfc="none", mec=TRI_B, mew=1)
-        ax.plot(X(r.true_lhv), ya + .09, marker="v", ms=4.6, mfc="none", mec=TRI_B, mew=1)
+        if int(r.units) == 1:   # single analytical unit: the historical range reduces to one value, shown as a short tick
+            ax.plot([X(r.h_min)] * 2, [ya - .045, ya + .045], color="#888", lw=1.6, solid_capstyle="butt", alpha=.85)
+        else:
+            ax.plot([max(X(r.h_min), X(LO)), X(r.h_max)], [ya, ya], color="#888", lw=4, solid_capstyle="butt", alpha=.85)
+        ax.plot(X(r.hist_lhv), ya + .09, marker="^", ms=4.6, mfc="none", mec=HIST_COLOR, mew=1)
+        ax.plot(X(r.true_lhv), ya + .09, marker="v", ms=4.6, mfc="none", mec=GROUND_TRUTH_COLOR, mew=1)
         dl = r.lhv_change
-        ax.text(x0 + .5, y0 + .30, f"ΔLHV {dl:+.1f} ({sp(dl / r.hist_lhv)})", ha="center", va="center", fontsize=6.1,
+        ax.text(x0 + .5, y0 + .30, f"ΔLHV {dl:+.1f} ({sp(dl / r.hist_lhv)})", ha="center", va="center", fontsize=6.1, color=GROUND_TRUTH_COLOR,
                 fontweight="bold" if abs(dl) >= 2 else "normal")
         cx, cy, rad = x0 + .22, y0 + .11, .055
         ax.add_patch(Circle((cx, cy), rad, facecolor="white", edgecolor="#555", lw=.5, transform=ax.transData))
         if r.true_heat_share > .005:
-            ax.add_patch(Wedge((cx, cy), rad, 90 - 360 * r.true_heat_share, 90, facecolor="#555", edgecolor="none"))
-        ax.text(cx + .08, cy, f"{r.true_heat_share:.0%}", ha="left", va="center", fontsize=5.7, color="#333")
-        ax.text(x0 + .95, cy, f"ΔHC {sp(r.dHC)}", ha="right", va="center", fontsize=5.9,
+            ax.add_patch(Wedge((cx, cy), rad, 90 - 360 * r.true_heat_share, 90, facecolor=GROUND_TRUTH_COLOR, edgecolor="none"))
+        ax.text(cx + .08, cy, f"{r.true_heat_share:.0%}", ha="left", va="center", fontsize=5.7, color=GROUND_TRUTH_COLOR)
+        ax.text(x0 + .95, cy, f"ΔHC {sp(r.dHC)}", ha="right", va="center", fontsize=5.9, color=GROUND_TRUTH_COLOR,
                 fontweight="bold" if abs(r.dHC) > .05 else "normal")
 
     frame(ax, rows, cols, c.index, draw, None)
@@ -173,25 +184,26 @@ def panel_b(ax, u, c, g):
     for s in range(5):
         ax.add_patch(Rectangle((.06 + .08 * s, y0 - .12), .08, .08, facecolor=PAL[s], edgecolor="#666", lw=.4))
         ax.text(.10 + .08 * s, y0 - .08, str(s), fontsize=5.3, ha="center", va="center")
-    L = [(dict(color=NEC, marker="$NE$", ms=10), "shared: historical LHV cannot explain"),
-         (dict(color=SSC, marker="$SS$", ms=9), "single side: own coefficient outside"),
-         (dict(marker="^", mfc="none", mec=TRI_B, ms=6), "historical cell LHV"),
-         (dict(marker="v", mfc="none", mec=TRI_B, ms=6), "true cell LHV"),
-         (dict(color="#888", lw=4), "Historical fine-class LHV min–max")]
+    L = [(dict(color=NEC, marker="$NE$", ms=10), "NE: historical LHV cannot explain"),
+         (dict(color=SSC, marker="$SS$", ms=9), "SS: representative LHV outside CI"),
+         (dict(marker="^", mfc="none", mec=HIST_COLOR, ms=6), "historical cell LHV"),
+         (dict(marker="v", mfc="none", mec=GROUND_TRUTH_COLOR, ms=6), "true cell LHV"),
+         (dict(color="#888", lw=4), "Historical fine-category LHV range")]
     R2 = [(dict(color=STC, marker="$★$", ms=9), "strong LHV signal ≥ 50 %"),
-          (dict(marker="o", color="#555", ms=6), "pie: true cell heat / true total"),
-          (None, "ΔHC: Δ cell heat / hist. total (bold > 5%)"),
-          (None, "u: computing units in cell")]
+          (dict(marker="o", color=GROUND_TRUTH_COLOR, ms=6), "pie: true cell heat / true total"),
+          (None, "ΔHC: Δ heat / hist. total (bold: |ΔHC|>5%)"),
+          (None, "u: analytical units in cell")]
+    GT_LABELS = ("true cell LHV", "pie: true cell heat / true total", "ΔHC: Δ heat / hist. total (bold: |ΔHC|>5%)")
     for (kw, lab), yy in zip(L, np.arange(y0 - .37, 0, -.135)):
         if "lw" in kw:
             ax.plot([.07, .19], [yy, yy], **kw, solid_capstyle="butt")
         else:
             ax.plot(.13, yy, ls="", **kw)
-        ax.text(.22, yy, lab, fontsize=5.6, va="center")
+        ax.text(.22, yy, lab, fontsize=5.6, va="center", color=GROUND_TRUTH_COLOR if lab in GT_LABELS else "black")
     for (kw, lab), yy in zip(R2, np.arange(y0 - .37, 0, -.135)):
         if kw:
-            ax.plot(1.52, yy, ls="", **kw)
-        ax.text(1.59, yy, lab, fontsize=5.6, va="center")
+            ax.plot(1.60, yy, ls="", **kw)
+        ax.text(1.66, yy, lab, fontsize=5.6, va="center", color=GROUND_TRUTH_COLOR if lab in GT_LABELS else "black")
 
 
 def panel_c(ax, T5):
@@ -201,9 +213,9 @@ def panel_c(ax, T5):
         x1 = min(1.0, 1.0 / e)
         ax.plot([0, x1], [0, x1 * e], color="#ddd", lw=.7, zorder=0)
         if e == 1:
-            ax.text(.98, .93, "E = 1", fontsize=4.5, color="#aaa", ha="right", va="top")
+            ax.text(.98, .93, "B/M = 1", fontsize=4.5, color="#aaa", ha="right", va="top")
         else:
-            ax.text(x1, x1 * e + .01, f"E = {e:g}", fontsize=4.5, color="#aaa", ha=ha, va="bottom")
+            ax.text(x1, x1 * e + .01, f"B/M = {e:g}", fontsize=4.5, color="#aaa", ha=ha, va="bottom")
     for tot, fill in ((24, False), (120, True)):
         col = RED if fill else LRED
         sh = T5[T5.design.str.startswith(f"shared {tot // 2}+")].copy()
@@ -252,7 +264,9 @@ def figure(n=60):
         fig.text(.012, y, "PF (physical groups)", rotation=90, ha="left", va="center", fontsize=8.5)
     fig.text(L + Wd / 2, .0, "HF (LHV groups, MJ/kg dry)", ha="center", va="top", fontsize=8.5)
     p = OUT / f"Fig4_n{n}.png"
-    fig.savefig(p, dpi=300, bbox_inches="tight"); plt.close(fig)
+    fig.savefig(p, dpi=300, bbox_inches="tight")
+    fig.savefig(p.with_suffix(".pdf"), bbox_inches="tight"); fig.savefig(p.with_suffix(".svg"), bbox_inches="tight")
+    plt.close(fig)
     return p
 
 

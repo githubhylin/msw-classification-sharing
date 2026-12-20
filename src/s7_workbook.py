@@ -41,6 +41,27 @@ def t2(Rs, nA):
     return pd.DataFrame(out).sort_values(["n", "threshold"], ascending=[True, False])
 
 
+def t11(u):
+    """Cell-level share bounds and strong signals (Fig. 4a,b; Section 3.3), main and control scenarios,
+    n = 12, 36, 60, 120, 240 composition records per classification (LHV records n/3)."""
+    B = pd.read_csv(MC / "cell_bounds_a100.csv.gz")
+    g = u.groupby("cell").agg(PF_group=("PF", "first"), HF_group=("HF", "first"), units=("p", "size"),
+                              hist_share=("p", "sum"), hist_lhv_min=("h", "min"), hist_lhv_max=("h", "max"))
+    hs = B.cell.map(g.hist_share)
+    B = B.assign(strong_share=(hs < B.shared_lo) | (hs > B.shared_hi),
+                 lhv_bounded=(B.lhv_status_lo == core.OK) & (B.lhv_status_hi == core.OK))
+    cols = ["PF_lo", "PF_hi", "HF_lo", "HF_hi", "shared_lo", "shared_hi"]
+    a = B.groupby(["scenario", "n", "cell"]).agg(
+        **{f"{c}_median": (c, "median") for c in cols},
+        freq_strong_share_signal=("strong_share", "mean"), freq_strong_lhv_signal=("strong_lhv", "mean"),
+        compatible_replicates=("rep", "nunique"), replicates_with_bounded_cell_lhv=("lhv_bounded", "sum")).reset_index()
+    a = a.join(g, on="cell")
+    a.insert(2, "lhv_records", a.n // 3)
+    a["scenario"] = pd.Categorical(a.scenario, ["main", "control"])
+    first = ["scenario", "n", "lhv_records", "cell", "PF_group", "HF_group", "units", "hist_share", "hist_lhv_min", "hist_lhv_max"]
+    return a[first + [c for c in a.columns if c not in first]].sort_values(["scenario", "n", "cell"]).reset_index(drop=True)
+
+
 if __name__ == "__main__":
     u, A, sG, cells = core.setup()
     tr = core.truth(u)["main"]
@@ -74,6 +95,7 @@ if __name__ == "__main__":
     T9 = pd.read_csv(CAL / "T9_rare_category.csv")
     T10 = pd.read_csv(core.ROOT / "data" / "bali" / "bali_monthly_reports.csv")
     T10b = pd.read_csv(CAL / "T10b_alpha0_calibration.csv", index_col=0)
+    T11 = t11(u)
     readme = pd.DataFrame([
         ("T1", "Table S9", "s7_workbook.py (from units30)", "truth frame per cell"),
         ("T2", "Tables S10, S13, Figs. S2, S3", "s3_truth_eval.py, s7_workbook.py", "per n and threshold: empty, cells, hits, coverage, M, B, B_A, E (means, medians, 5-95 %), stability"),
@@ -86,7 +108,8 @@ if __name__ == "__main__":
         ("T8", "Table S14, Fig. S4", "s5_alpha.py", "alpha0 sensitivity"),
         ("T9", "Table S5", "s0_alpha0.py", "rare-category share, Dirichlet vs discrete items"),
         ("T10", "Table S5b, Text S2.1 (Note 1)", "data/bali/bali_monthly_reports.csv", "Bali incinerator monthly sampling reports, 2022-07 to 2026-08 (50 reports x 3 samples), with report URL"),
-        ("T10b", "Table S5b", "s0_alpha0.py", "alpha0 calibration: component means and variances, estimates, month-level bootstrap 5-95 %")],
+        ("T10b", "Table S5b", "s0_alpha0.py", "alpha0 calibration: component means and variances, estimates, month-level bootstrap 5-95 %"),
+        ("T11", "Fig. 4a,b, Section 3.3, Text S4.1", "s4_bounds.py, s7_workbook.py", "per scenario, n (12, 36, 60, 120, 240) and cell: median feasible share bounds (PF alone, HF alone, shared), strong share and LHV signal frequencies, compatible replicates; other record counts not computed")],
         columns=["sheet", "SI item", "script", "content"])
     note = ("Units: physical composition, moisture, ash and combustible in % (wet basis) as printed; hhv_kcal, lhv_kcal in kcal/kg. "
             "Samples: pit = 貯坑垃圾, A = 甲方垃圾, B = 乙方垃圾. Source: Bali Refuse Incineration Plant, New Taipei City, "
@@ -99,4 +122,5 @@ if __name__ == "__main__":
         pd.concat([T10, pd.DataFrame([{}, {"report_month_ROC": note}])], ignore_index=True).to_excel(w, "T10", index=False)
         k = list(T10b.index).index("days")
         pd.concat([T10b.iloc[:k], pd.DataFrame(index=[None]), T10b.iloc[k:]]).to_excel(w, "T10b")
+        T11.to_excel(w, "T11", index=False)
     print(OUT)

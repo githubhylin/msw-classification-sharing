@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent.parent; RES = ROOT / "results" / "sec32"
 BLUE, RED = "#26547c", "#b5473a"
-NAMES = {"Food": "Food", "Paper": "Paper", "Plastic": "Plastic", "Garden": "Garden", "Misc_comb": "Other combustibles"}
+NAMES = {"Food": "Food", "Paper": "Paper", "Plastic": "Plastic", "Garden": "Garden", "Misc_comb": "Misc_comb"}
 
 
 def fig3(kshow=12, out=RES / "fig3_retention_bias.png"):
