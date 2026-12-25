@@ -15,6 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-9150-1137"
     affiliation: "Department of Environmental Engineering and Management, Chaoyang University of Technology, Taichung, Taiwan"
 version: 1.0.1
+doi: 10.5281/zenodo.25623607
 date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/githubhylin/msw-classification-sharing"
