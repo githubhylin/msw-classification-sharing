@@ -37,7 +37,9 @@ def fig3(kshow=12, out=RES / "fig3_retention_bias.png"):
     c.set(xlabel="Group contribution to prediction bias (MJ/kg dry)", title="(c) Group contributions: PF and HF with five groups")
     for ax in (a, b, c):
         for s in ("top", "right"): ax.spines[s].set_visible(False)
-    fig.savefig(out, dpi=300, bbox_inches="tight"); plt.close(fig)
+    fig.savefig(out, dpi=300, bbox_inches="tight")
+    for ext in (".pdf", ".svg"): fig.savefig(Path(out).with_suffix(ext), bbox_inches="tight")
+    plt.close(fig)
     return out
 
 
